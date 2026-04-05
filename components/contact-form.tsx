@@ -12,7 +12,11 @@ export function ContactForm() {
 
   if (submitted) {
     return (
-      <div className="flex items-center justify-center rounded-lg border border-primary/30 bg-card p-10">
+      <div
+        className="flex items-center justify-center rounded-lg border border-primary/30 bg-card p-10"
+        role="status"
+        aria-live="polite"
+      >
         <div className="text-center">
           <p className="text-lg font-semibold text-foreground">
             Thanks for reaching out.

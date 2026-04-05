@@ -26,6 +26,7 @@ export default function BookingPage() {
             height="700"
             style={{ border: 0, minHeight: 700 }}
             loading="lazy"
+            allowFullScreen
           />
         </div>
         <div className="mt-8 text-center">
