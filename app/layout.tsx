@@ -10,11 +10,11 @@ const inter = Inter({ subsets: ['latin'], display: 'swap', variable: '--font-int
 
 export const metadata: Metadata = {
   title: {
-    default: 'Gold Line Barbershop | Premium Miami Barber',
+    default: 'Gold Line Barbershop | Miami Barber Shop',
     template: '%s | Gold Line Barbershop',
   },
   description:
-    'Luxury barbershop in Miami specializing in fades, beard trims, and classic men\'s haircuts.',
+    'Barber shop in Miami for fades, beard trims, and classic cuts with online booking.',
   keywords: [
     'Miami barbershop',
     'Brickell barber',
@@ -25,9 +25,9 @@ export const metadata: Metadata = {
   ],
   metadataBase: new URL('https://goldlinebarber.com'),
   openGraph: {
-    title: 'Gold Line Barbershop | Premium Miami Barber',
+    title: 'Gold Line Barbershop | Miami Barber Shop',
     description:
-      'Luxury barbershop in Miami specializing in fades, beard trims, and classic men\'s haircuts.',
+      'Barber shop in Miami for fades, beard trims, and classic cuts with online booking.',
     url: 'https://goldlinebarber.com',
     siteName: 'Gold Line Barbershop',
     locale: 'en_US',
@@ -46,7 +46,7 @@ const jsonLd = {
   "@type": "BarberShop",
   name: "Gold Line Barbershop",
   description:
-    "Luxury barbershop in Miami specializing in fades, beard trims, and classic men's haircuts.",
+    "Barber shop in Miami for fades, beard trims, and classic cuts with online booking.",
   url: "https://goldlinebarber.com",
   telephone: "+13055550198",
   email: "booking@goldlinebarber.com",

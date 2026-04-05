@@ -32,7 +32,7 @@ export function Header() {
               href="/booking"
               className="inline-flex items-center justify-center rounded-lg bg-primary px-5 py-2 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
             >
-              Book Now
+              Book
             </Link>
           </li>
         </ul>
@@ -55,7 +55,7 @@ function MobileMenu() {
         href="/booking"
         className="inline-flex items-center justify-center rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
       >
-        Book Now
+        Book
       </Link>
     </div>
   )

@@ -5,7 +5,7 @@ import { ContactForm } from "@/components/contact-form"
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Get in touch with Gold Line Barbershop in Miami. Book your appointment, find our location on Brickell Ave, or send us a message.",
+    "Contact Gold Line Barbershop in Miami for questions, bookings, and location details.",
 }
 
 export default function ContactPage() {
